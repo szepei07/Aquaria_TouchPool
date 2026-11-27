@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-AquariaTouchpoolAR_WebAR-0.1.0";
 const contentToCache = [
-    "Build/touchpool_1.loader.js",
-    "Build/touchpool_1.framework.js",
-    "Build/touchpool_1.data",
-    "Build/touchpool_1.wasm",
+    "Build/touchpool_3.loader.js",
+    "Build/touchpool_3.framework.js",
+    "Build/touchpool_3.data",
+    "Build/touchpool_3.wasm",
     "TemplateData/style.css"
 
 ];
